@@ -1,0 +1,32 @@
+ALGORITHM CountSentenceDetails
+
+Sentence = My name is Precious, and I love coding.
+
+VAR
+    charCount, wordCount, vowelCount: INTEGER;
+    c : CHARACTER;
+
+BEGIN
+    charCount := 0
+    wordCount := 1
+    vowelCount := 0
+
+    REPEAT
+          Read character = 'c'
+            charCount := charCount + 1
+
+          IF c is one of 'a', 'e', 'i', 'o', 'u', 'A', 'E', 'I', 'O', 'U' THEN
+            vowelCount := vowelCount + 1
+          END_IF
+
+          IF c = ' ' THEN
+            wordCount := wordCount + 1
+          END_IF
+
+UNTIL c = '.'
+
+Number of characters: 39
+Number of words: 8
+Number of vowels: 13
+
+END
